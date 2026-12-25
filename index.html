@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+   <title>WebAlbi | Custom-built websites</title>
+   <meta name="claude:search"
+      content="Website of WebAlbi, a web studio building custom websites. It has Home, About, Services, Work portfolio and Contact pages in a lavender and violet design with animated particles.">
+   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet">
+   <style>
+</style>
+</head>
+
+<body>
+   <canvas id="dots" aria-hidden="true"></canvas>
+   <header>
+      <nav class="wrap">
+         <a class="logo" href="#home"><svg width="44" height="34" viewBox="0 0 44 34" fill="none" stroke="url(#lg)"
+               stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+               <defs>
+                  <linearGradient id="lg" gradientUnits="userSpaceOnUse" x1="0" x2="44">
+                     <stop stop-color="#7b2ff2" />
+                     <stop offset="1" stop-color="#de2675" />
+                  </linearGradient>
+               </defs>
+               <path d="M4 5l9 24 9-18 9 18 9-24" />
+            </svg>WEBALBI</a>
+         <div class="links" id="links"><a href="#home">Home</a><a href="#about">About</a><a
+               href="#services">Services</a><a href="#work">Work</a><a href="#contact">Contact</a></div>
+         <a class="btn" href="#contact">Get in touch →</a>
+         <button class="btn" id="menu" aria-expanded="false">Menu</button>
+      </nav>
+   </header>
+
+   <main class="wrap">
+      <div class="page" id="p-home">
+         <section class="two hero">
+            <div>
+               <p class="tag">Custom-built, worldwide</p>
+               <h1><span>Your website.</span><span>Your vision.</span><span>Our craft.</span></h1>
+               <p style="font-size:20px;margin-top:22px;max-width:30em">Custom-built digital experiences, crafted
+                  especially for your business.</p>
+               <div class="acts"><a class="btn fill" href="#contact">Start a project →</a><a class="btn"
+                     href="#work">See our work</a></div>
+            </div>
+            <svg class="art" id="art" viewBox="0 0 500 500" aria-hidden="true">
+               <defs>
+                  <linearGradient id="o" x1="0" y1="0" x2="0" y2="1">
+                     <stop stop-color="#eca9fb" />
+                     <stop offset=".6" stop-color="#a344f5" />
+                     <stop offset="1" stop-color="#3d1478" />
+                  </linearGradient>
+                  <radialGradient id="k" cx=".35" cy=".3">
+                     <stop stop-color="#ccc" />
+                     <stop offset=".25" stop-color="#333" />
+                     <stop offset="1" stop-color="#08040f" />
+                  </radialGradient>
+                  <mask id="m">
+                     <rect width="500" height="500" fill="#fff" />
+                     <path stroke="#000" d="M0 282h500" stroke-width="5" />
+                     <path stroke="#000" stroke-width="8" d="M0 312h500" />
+                     <path stroke="#000" stroke-width="11" d="M0 345h500" />
+                     <path stroke="#000" stroke-width="14" d="M0 381h500" />
+                  </mask>
+               </defs>
+               <circle cx="250" cy="250" r="244" fill="none" stroke="#d8cfea" />
+               <g class="float">
+                  <circle cx="250" cy="250" r="166" fill="url(#o)" mask="url(#m)" />
+               </g>
+               <g fill="none" stroke="url(#o)" stroke-linecap="round">
+                  <path class="swoosh" stroke-width="7" d="M35 340C150 470 390 340 465 210" />
+                  <path class="swoosh" stroke-width="4" d="M45 205C140 70 310 20 430 85" />
+                  <path class="swoosh" stroke-width="3" d="M70 260C180 150 360 110 480 190" />
+               </g>
+               <g class="float" style="animation-delay:-3s">
+                  <circle cx="110" cy="345" r="58" fill="url(#k)" />
+               </g>
+            </svg>
+         </section>
+         <div class="band" aria-hidden="true">
+            <div id="mq"><span>Business websites</span><span>Online stores</span><span>Web apps</span><span>Admin
+                  dashboards</span><span>Databases</span></div>
+         </div>
+
+         <section class="two">
+            <div class="code" id="code"></div>
+            <div>
+               <h2>Websites that work as hard as <em>your business.</em></h2>
+               <p>Made to order, from the pages visitors see to the systems running behind them.</p>
+               <div class="stats">
+                  <div><strong>100%</strong>Custom-built</div>
+                  <div><strong>1 team</strong>Design to database</div>
+                  <div><strong>Yours</strong>Admin dashboard</div>
+               </div>
+            </div>
+         </section>
+
+         <section>
+            <h2>From concept to launch, <em>we build all of it.</em></h2>
+            <div class="grid svc"></div>
+         </section>
+         <section>
+            <h2>Websites shaped around <em>your business.</em></h2>
+            <div class="grid" id="featured"></div>
+            <div class="acts"><a class="btn" href="#work">View all projects →</a></div>
+         </section>
+         <section>
+            <h2>Picture <em>your website.</em></h2>
+            <p>Type your business name, pick a colour and switch screens.</p>
+            <div class="chips"><input id="bn" class="btn" placeholder="Your business name"
+                  aria-label="Your business name" maxlength="28"><button class="btn sw"
+                  data-c="#7b2ff2">Violet</button><button class="btn sw" data-c="#de2675">Rose</button><button
+                  class="btn sw" data-c="#0d8a72">Emerald</button><button class="btn sw"
+                  data-c="#d26a12">Amber</button><button class="btn" id="dev">Phone view</button></div>
+            <div class="browser" id="br">
+               <header>●●●</header>
+               <div class="screen">
+                  <h3 id="bt">Your Business</h3>
+                  <p>A welcome that tells visitors what you do and why to choose you.</p>
+                  <div class="blocks"><i></i><i></i><i></i></div>
+               </div>
+            </div>
+         </section>
+         <section>
+            <h2>Everything <em>behind the beauty.</em></h2>
+            <div class="bento">
+               <article class="card wide dark tilt">
+                  <h3>Your own admin dashboard</h3>
+                  <p>Update your content yourself, from one private place.</p>
+               </article>
+               <article class="card tilt">
+                  <h3>Fits every screen</h3>
+                  <p>Comfortable on phones, tablets and desktops.</p>
+               </article>
+               <article class="card tilt">
+                  <h3>Enquiries made easy</h3>
+                  <p>Forms, WhatsApp and email links so customers can reach you.</p>
+               </article>
+               <article class="card wide tilt">
+                  <h3>A database that fits</h3>
+                  <p>Products, bookings or customer records, organised around how you work.</p>
+               </article>
+            </div>
+         </section>
+         <section class="two">
+            <div>
+               <div class="ring"></div>
+               <h2>A simple process. <em>A big impact.</em></h2>
+            </div>
+            <ol class="steps"></ol>
+         </section>
+         <section class="two" style="align-items:start">
+            <h2>Questions, <em>answered.</em></h2>
+            <div>
+               <details>
+                  <summary>What do you need from me to start?</summary>
+                  <p>A short description of your business, your goals, and any logo, photos or websites you like.</p>
+               </details>
+               <details>
+                  <summary>Can I update the website myself?</summary>
+                  <p>Yes. Your site launches with your own admin dashboard.</p>
+               </details>
+               <details>
+                  <summary>Do you work with clients outside India?</summary>
+                  <p>Yes, we build for businesses worldwide.</p>
+               </details>
+               <details>
+                  <summary>How much does it cost and how long does it take?</summary>
+                  <p>It depends on the pages and features you need. Tell us about your project and we’ll discuss both.
+                  </p>
+               </details>
+            </div>
+         </section>
+      </div>
+
+      <div class="page" id="p-about">
+         <section>
+            <p class="tag">About WebAlbi</p>
+            <h1>Built to order.<br><em>Never off the shelf.</em></h1>
+            <p style="font-size:20px;max-width:34em;margin-top:22px">WebAlbi is a web studio creating custom websites
+               for businesses worldwide. We handle design, front end, back end and database, so you deal with one team
+               from the first idea to launch.</p>
+         </section>
+         <section class="grid">
+            <article class="card">
+               <h3>Made for you</h3>
+               <p>Your design starts with your business, your customers and your goals.</p>
+            </article>
+            <article class="card">
+               <h3>One team</h3>
+               <p>The people designing your pages also build the systems behind them.</p>
+            </article>
+            <article class="card">
+               <h3>You’re in control</h3>
+               <p>Your site launches with your own admin dashboard.</p>
+            </article>
+         </section>
+         <section>
+            <h2>What we <em>care about.</em></h2>
+            <div class="bento">
+               <article class="card wide dark">
+                  <h3>Design with a reason</h3>
+                  <p>Every section should help your visitor understand, trust or act.</p>
+               </article>
+               <article class="card">
+                  <h3>Clear talk</h3>
+                  <p>Plain language about what we’re building and why.</p>
+               </article>
+               <article class="card">
+                  <h3>Details matter</h3>
+                  <p>Spacing, motion and wording all get attention.</p>
+               </article>
+               <article class="card wide">
+                  <h3>Built to grow</h3>
+                  <p>A structure that leaves room for new pages and features.</p>
+               </article>
+            </div>
+         </section>
+         <section class="two">
+            <h2>How we <em>work with you.</em></h2>
+            <ol class="steps"></ol>
+         </section>
+      </div>
+
+      <div class="page" id="p-services">
+         <section>
+            <h1>What we <em>build.</em></h1>
+            <p style="font-size:20px;margin:18px 0 34px">Everything your website needs, under one roof.</p>
+            <div class="grid svc"></div>
+         </section>
+         <section>
+            <h2>Choose what <em>fits you.</em></h2>
+            <div class="grid">
+               <article class="card tilt">
+                  <h3>Business website</h3>
+                  <p>Present your services, your story and your contact details with polish.</p>
+               </article>
+               <article class="card tilt">
+                  <h3>Online store</h3>
+                  <p>Showcase products and manage them from your dashboard.</p>
+               </article>
+               <article class="card tilt">
+                  <h3>Web app</h3>
+                  <p>Custom tools with accounts, data and reports.</p>
+               </article>
+            </div>
+         </section>
+         <section class="two">
+            <div>
+               <h2>Your own <em>admin dashboard.</em></h2>
+               <p>Manage your website’s content yourself. We shape the dashboard around what you need to update, such as
+                  products, enquiries or photos.</p>
+            </div>
+            <ol class="steps"></ol>
+         </section>
+      </div>
+
+      <div class="page" id="p-work">
+         <section>
+            <h1>Our <em>work.</em></h1>
+            <p style="font-size:20px;margin-top:18px">Concept designs showing what we can shape for different
+               businesses.</p>
+            <div class="chips" id="chips"></div>
+            <div class="grid" id="all"></div>
+         </section>
+      </div>
+
+      <div class="page" id="p-contact">
+         <section class="two" style="align-items:start">
+            <div>
+               <h1>Let’s <em>talk.</em></h1>
+               <p style="font-size:20px;margin:20px 0">Tell us about your project. Your message opens in WhatsApp or
+                  your email app, ready to send.</p>
+               <p><b>WhatsApp</b><br><a href="https://wa.me/918111907920" target="_blank" rel="noopener">+91 8111
+                     907920</a></p>
+               <p style="margin-top:14px"><b>Email</b><br><a
+                     href="mailto:webalbibuild@gmail.com">webalbibuild@gmail.com</a></p>
+            </div>
+            <form class="card" id="form">
+               <label class="field">Your name<input name="n" required></label>
+               <label class="field">What do you need?<select name="t">
+                     <option>Business website</option>
+                     <option>Online store</option>
+                     <option>Web app</option>
+                     <option>Something else</option>
+                  </select></label>
+               <label class="field">About your project<textarea name="m" rows="4" required></textarea></label>
+               <button class="btn fill" value="wa">Send on WhatsApp</button> <button class="btn" value="mail">Send by
+                  email</button>
+            </form>
+         </section>
+      </div>
+
+      <div class="cta two">
+         <div>
+            <h2>Let’s build your <em>digital presence.</em></h2>
+            <p>Have a project in mind? Let’s talk.</p>
+         </div>
+         <div><a class="pill" href="https://wa.me/918111907920" target="_blank" rel="noopener">WhatsApp: +91 8111
+               907920</a><a class="pill" href="mailto:webalbibuild@gmail.com">Email: webalbibuild@gmail.com</a></div>
+      </div>
+      <footer>© 2026 WebAlbi. Custom-built, worldwide.</footer>
+   </main>
+   <dialog id="dlg">
+      <h3></h3>
+      <p></p>
+      <div class="acts"><a class="btn fill" href="#contact">Start a similar project</a><button
+            class="btn">Close</button></div>
+   </dialog>
+
+   <script>
+      const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
+      const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+      /* ===== ADD YOUR PROJECTS HERE =====
+         name, category, description, art (below) OR img:'photo-url-or-data-uri', link (optional), concept (true/false) */
+      const art = (bg, shape) => `<svg viewBox="0 0 300 340" preserveAspectRatio="xMidYMid slice"><rect width="300" height="340" fill="${bg}"/>${shape}</svg>`;
+      const PROJECTS = [
+         { name: 'Naina Boutique', category: 'Storefront', description: 'A fashion storefront concept with a rich, warm look that lets the collection stand out.', concept: true, art: art('#5c0f2b', '<circle cx="200" cy="105" r="55" fill="#dcb06a"/><circle cx="200" cy="105" r="80" fill="none" stroke="#dcb06a55"/>') },
+         { name: 'Summit', category: 'Brand website', description: 'A brand website concept built around bold landscape imagery.', concept: true, art: art('#a562de', '<circle cx="195" cy="110" r="40" fill="#ffe3f5"/><path d="M0 240L90 140l60 70 45-55 105 115v70H0z" fill="#26103f"/>') },
+         { name: 'Pulse', category: 'Web app', description: 'A web app concept that turns business data into clear, readable charts.', concept: true, art: art('#21102f', '<g fill="#dc9df0"><path d="M45 170h32v80H45zM105 130h32v120h-32zM165 155h32v95h-32zM225 90h32v160h-32z"/></g>') }
+      ];
+
+      const card = (p, i) => `<button class="proj tilt" data-i="${i}">${p.img ? `<img src="${p.img}" alt="">` : p.art}${p.concept ? '<i>Concept</i>' : ''}<span><strong>${p.name}</strong><br>${p.category} →</span></button>`;
+      $('#featured').innerHTML = PROJECTS.slice(0, 3).map(card).join('');
+      function show(c) { $('#all').innerHTML = PROJECTS.map((p, i) => c == 'All' || p.category == c ? card(p, i) : '').join(''); $$('#chips button').forEach(b => b.classList.toggle('on', b.textContent == c)) }
+      $('#chips').innerHTML = ['All', ...new Set(PROJECTS.map(p => p.category))].map(c => `<button class="btn">${c}</button>`).join('');
+      show('All');
+
+      const wave = '<svg class="wave" viewBox="0 0 300 90" preserveAspectRatio="none"><path d="M0 70C90 20 150 90 300 10V90H0z" fill="COL"/></svg>';
+      const svc = [['‹ ›', 'Custom-built websites', 'Your design. Built by us.', '#b45cf5'], ['✎', 'Elegant front end', 'Polished, smooth, responsive.', '#17101f'], ['≡', 'Back end and database', 'Data and features that just work.', '#7b2ff2']];
+      $$('.svc').forEach(e => e.innerHTML = svc.map(s => `<article class="card tilt"><div class="ico">${s[0]}</div><h3>${s[1]}</h3><p>${s[2]}</p>${wave.replace('COL', s[3])}</article>`).join(''));
+      const steps = [['Discover', 'We learn your business.'], ['Create', 'Designed and built end to end.'], ['Deliver', 'Launch with your own dashboard.']];
+      $$('.steps').forEach(e => e.innerHTML = steps.map((s, i) => `<li><b>0${i + 1}</b><div><h3>${s[0]}</h3><p>${s[1]}</p></div></li>`).join(''));
+
+      const src = 'const site = {\n  design:  "yours",\n  backend: "powerful",\n  control: "you",\n};';
+      let n = calm ? src.length : 0;
+      (function type() { $('#code').innerHTML = '<b>' + src.slice(0, n) + (n < src.length ? '▍' : '') + '</b>'; if (n++ < src.length) setTimeout(type, 45) })();
+
+      function route() {
+         const h = location.hash.slice(1), id = $('#p-' + h) ? h : 'home';
+         $$('.page').forEach(p => p.classList.toggle('on', p.id == 'p-' + id));
+         $$('#links a').forEach(a => a.classList.toggle('on', a.hash == '#' + id));
+         $('#links').classList.remove('open'); $('#menu').setAttribute('aria-expanded', false); $('#dlg').close(); scrollTo({ top: 0, behavior: 'instant' })
+      }
+      addEventListener('hashchange', route); route();
+      $('#menu').onclick = e => e.target.setAttribute('aria-expanded', $('#links').classList.toggle('open'));
+
+      document.addEventListener('click', e => {
+         const c = e.target.closest('#chips button'); if (c) show(c.textContent);
+         const p = e.target.closest('.proj'); if (p) {
+            const d = PROJECTS[p.dataset.i], g = $('#dlg'); g.querySelector('h3').textContent = d.name; g.querySelector('p').textContent = d.description;
+            if (d.link) { const a = document.createElement('a'); a.href = d.link; a.target = '_blank'; a.textContent = ' Visit site'; g.querySelector('p').append(a) } g.showModal()
+         }
+      });
+      $('#dlg button').onclick = () => $('#dlg').close();
+      $('#form').onsubmit = e => {
+         e.preventDefault(); const f = new FormData(e.target), t = encodeURIComponent(`Hi WebAlbi, I'm ${f.get('n')}. I need: ${f.get('t')}.\n${f.get('m')}`);
+         const a = document.createElement('a'); a.target = '_blank'; a.rel = 'noopener'; a.href = e.submitter.value == 'wa' ? 'https://wa.me/918111907920?text=' + t : 'mailto:webalbibuild@gmail.com?subject=New%20project&body=' + t; a.click()
+      };
+
+      $('#mq').innerHTML += $('#mq').innerHTML;
+      $('#bn').oninput = e => $('#bt').textContent = e.target.value || 'Your Business';
+      $$('.sw').forEach(b => b.onclick = () => $('#br').style.setProperty('--c', b.dataset.c));
+      $('#dev').onclick = e => e.target.textContent = $('.screen').classList.toggle('phone') ? 'Desktop view' : 'Phone view';
+      const bar = document.body.appendChild(document.createElement('div')); bar.id = 'bar';
+      addEventListener('scroll', () => bar.style.transform = `scaleX(${scrollY / (document.documentElement.scrollHeight - innerHeight || 1)})`);
+      if (!calm) {
+         const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.remove('hide'); io.unobserve(e.target) } }));
+         $$('section:not(.hero)').forEach(s => { s.classList.add('rise', 'hide'); io.observe(s) });
+         addEventListener('pointermove', e => {
+            if (e.pointerType != 'mouse') return;
+            $('#art').style.transform = `translate(${(e.clientX / innerWidth - .5) * 18}px,${(e.clientY / innerHeight - .5) * 18}px)`;
+            $$('.tilt').forEach(c => {
+               const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+               c.style.transform = Math.abs(x) < .5 && Math.abs(y) < .5 ? `perspective(700px) rotateX(${-y * 9}deg) rotateY(${x * 9}deg)` : ''
+            })
+         });
+         const cv = $('#dots'), x = cv.getContext('2d'); let W, H, mx = -999, my = -999;
+         const size = () => { W = cv.width = innerWidth; H = cv.height = innerHeight }; size(); addEventListener('resize', size);
+         addEventListener('pointermove', e => { mx = e.clientX; my = e.clientY });
+         const ds = Array.from({ length: 45 }, (_, i) => ({ x: Math.random() * W, y: Math.random() * H, r: Math.random() * 3 + 1, v: Math.random() * .3 + .1, s: i % 9 == 0 }));
+         (function draw() {
+            x.clearRect(0, 0, W, H); for (const d of ds) {
+               d.y -= d.v; if (d.y < -10) { d.y = H + 10; d.x = Math.random() * W }
+               const dx = d.x - mx, dy = d.y - my, l = Math.hypot(dx, dy); if (l < 100 && l > 0) { d.x += dx / l * 1.5; d.y += dy / l * 1.5 }
+               x.fillStyle = d.s ? '#180b2e88' : '#9b4df566'; x.beginPath();
+               if (d.s) { const k = d.r * 3; x.moveTo(d.x, d.y - k); x.quadraticCurveTo(d.x, d.y, d.x + k, d.y); x.quadraticCurveTo(d.x, d.y, d.x, d.y + k); x.quadraticCurveTo(d.x, d.y, d.x - k, d.y); x.quadraticCurveTo(d.x, d.y, d.x, d.y - k) } else x.arc(d.x, d.y, d.r, 0, 7);
+               x.fill()
+            } requestAnimationFrame(draw)
+         })()
+      }
+   </script>
+</body>
+
+</html>
